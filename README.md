@@ -8,5 +8,7 @@ Jalankan via kit make.fun: `makefun grade-local --kit <kit> --bot . --driver pro
 
 ## Hasil grade-local (dev window 1440 bar)
 
-- Net PnL: (diisi setelah grade)
-- Guardrails: trades >= 1, DD <= 25%
+- Net PnL: +$8,310579 (return 0,83%; di 2x fees tetap +$7,794971)
+- 4 trade, win rate 100%, max drawdown 0,60%, 0 rejected, fees $0,512228
+- Guardrails met (trades >= 1, DD <= 25%); L1 regrade reproduced byte for byte
+- action_log_sha256: 066e14cf6cfed33b0fd5ca9ad067a3cf4155ffff5b7e4c275240c7fd21018876
